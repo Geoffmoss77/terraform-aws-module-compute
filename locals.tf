@@ -4,9 +4,9 @@ locals {
     replace(lower(trimspace(name)), " ", "") => instance
   }
 
-  mod_tags = merge(
-    var.base_tags,
-    { manager = "Michael Coulling-Green (CompMod v1.0.0)" }
-  )
+mod_tags = merge(
+  var.base_tags,
+  {manager = "Oliver Walsh (CompMod v1.0.1)"}
+)
 
 }

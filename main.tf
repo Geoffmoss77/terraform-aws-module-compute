@@ -1,10 +1,10 @@
-resource "terraform_data" "module_version" {
-  input = {
-    module  = "compute"
-    version = "1.0.0"
-    change  = "Manager details added"
-  }
-}
+ resource "terraform_data" "module_version" {
+ input = {
+   module = "compute"
+   version = "1.0.1"
+   change = "Manager change"
+   }
+ }
 
 
 data "aws_ami" "amazon_linux" {
